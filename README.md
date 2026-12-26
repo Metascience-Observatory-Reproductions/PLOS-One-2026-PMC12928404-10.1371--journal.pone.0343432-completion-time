@@ -77,7 +77,7 @@ First and last three rows; all 996 are in `compare.csv`, with the unrounded draw
 
 - Found with `rngdetect` version 0.1.0 (trend-plus-noise pass over PMC Open Access supplementary spreadsheets, 2026-12-11).
 - Reviewer verdict: *pending*.
-- The authors and the journal have not been contacted.
+- The authors were emailed on 17 December 2026. The journal has not been contacted.
 
 This repository documents a reproducible numerical match and does not establish how or why the values entered the paper.
 
